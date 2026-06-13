@@ -10,7 +10,10 @@ interface JamendoApi {
     suspend fun getTracks(
         @Query("client_id") clientId: String,
         @Query("format") format: String = "json",
-        @Query("limit") limit: Int = 20,
-        @Query("audioformat") audioFormat: String = "mp32"
+        @Query("limit") limit: Int = 30,
+        @Query("audioformat") audioFormat: String = "mp32",
+        @Query("namesearch") nameSearch: String? = null,
+        @Query("search") search: String? = null,
+        @Query("order") order: String = "relevance"
     ): JamendoResponse
 }

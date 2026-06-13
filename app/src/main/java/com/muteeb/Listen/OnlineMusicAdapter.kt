@@ -1,15 +1,14 @@
-package com.harshRajpurohit.musicPlayer
+package com.muteeb.Listen
 
 import Model.Track
-import android.content.Context
 import android.content.Intent
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
 import com.bumptech.glide.Glide
-import com.harshRajpurohit.musicPlayer.databinding.MusicViewBinding
+import com.muteeb.Listen.databinding.MusicViewBinding
 import kotlin.jvm.java
-import com.harshRajpurohit.musicPlayer.utils.formatDuration
+import com.muteeb.Listen.utils.formatDuration
 
 
 class OnlineMusicAdapter(

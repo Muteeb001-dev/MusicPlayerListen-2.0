@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Background Gradient Circle -->
+    <path android:pathData="M50,50m-45,0a45,45 0,1 1,90 0a45,45 0,1 1,-90 0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="90"
+                android:endY="90"
+                android:startX="10"
+                android:startY="10"
+                android:type="linear">
+                <item android:color="#FF6A11CB" android:offset="0" />
+                <item android:color="#FF2575FC" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Stylized Pulse / Play Icon -->
+    <!-- Soundwave bars forming a triangular play shape -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,35h6v30h-6z M47,25h6v50h-6z M59,35h6v30h-6z M71,43h6v14h-6z" />
+
+    <!-- Outer accent ring -->
+    <path
+        android:pathData="M50,50m-38,0a38,38 0,1 1,76 0a38,38 0,1 1,-76 0"
+        android:strokeWidth="2"
+        android:strokeColor="#4DFFFFFF" />
+
+</vector>

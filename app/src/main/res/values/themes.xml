@@ -14,7 +14,7 @@
     //Theme for Activities
     <style name="coolPink" parent="Theme.MaterialComponents.Light.NoActionBar">
         <item name="themeColor">@color/cool_pink</item>
-        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimary">@color/cool_pink</item>
         <item name="colorPrimaryVariant">@color/black</item>
         <item name="colorOnPrimary">@color/black</item>
         <item name="colorSecondary">@color/teal_200</item>
@@ -27,7 +27,7 @@
     </style>
     <style name="coolBlue" parent="Theme.MaterialComponents.Light.NoActionBar">
         <item name="themeColor">@color/cool_blue</item>
-        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimary">@color/cool_blue</item>
         <item name="colorPrimaryVariant">@color/black</item>
         <item name="colorOnPrimary">@color/black</item>
         <item name="colorSecondary">@color/teal_200</item>
@@ -53,7 +53,7 @@
     </style>
     <style name="coolGreen" parent="Theme.MaterialComponents.Light.NoActionBar">
         <item name="themeColor">@color/cool_green</item>
-        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimary">@color/cool_green</item>
         <item name="colorPrimaryVariant">@color/black</item>
         <item name="colorOnPrimary">@color/black</item>
         <item name="colorSecondary">@color/teal_200</item>
@@ -142,5 +142,11 @@
         <item name="android:statusBarColor" tools:targetApi="l">?attr/themeColor</item>
         <item name="dialogBtnBackground">@color/white</item>
         <item name="dialogTextColor">@color/black</item>
+    </style>
+
+    <style name="OnlineSearchTheme" parent="">
+        <item name="android:editTextColor">@android:color/white</item>
+        <item name="android:textColorPrimary">@android:color/white</item>
+        <item name="android:textColorHint">#80FFFFFF</item>
     </style>
 </resources>

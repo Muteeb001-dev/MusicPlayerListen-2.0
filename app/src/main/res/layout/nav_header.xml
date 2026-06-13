@@ -4,15 +4,15 @@
     android:layout_width="match_parent"
     android:layout_height="170dp"
     android:padding="16dp"
-    android:background="@color/cool_pink"
+    android:background="@drawable/gradient_pink"
     android:orientation="vertical"
     android:layout_marginTop="55dp">
 
     <ImageView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
         android:paddingTop="15dp"
-        android:src="@mipmap/music_player_icon_round"
+        android:src="@drawable/ic_music_launcher_foreground"
         android:contentDescription="@string/app_icon"/>
 
     <TextView

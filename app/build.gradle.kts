@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.harshRajpurohit.musicPlayer"
+    namespace = "com.muteeb.Listen"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.harshRajpurohit.musicPlayer"
+        applicationId = "com.muteeb.Listen"
         minSdk = 23
         targetSdk = 34
         versionCode = 11

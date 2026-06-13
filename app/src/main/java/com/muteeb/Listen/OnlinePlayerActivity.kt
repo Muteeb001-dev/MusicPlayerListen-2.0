@@ -1,4 +1,4 @@
-package com.harshRajpurohit.musicPlayer
+package com.muteeb.Listen
 
 import android.os.Bundle
 import android.widget.Toast
@@ -6,7 +6,7 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.media3.common.MediaItem
 import androidx.media3.exoplayer.ExoPlayer
 import com.bumptech.glide.Glide
-import com.harshRajpurohit.musicPlayer.databinding.ActivityOnlinePlayerBinding
+import com.muteeb.Listen.databinding.ActivityOnlinePlayerBinding
 
 class OnlinePlayerActivity : AppCompatActivity() {
 

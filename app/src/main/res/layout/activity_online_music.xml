@@ -8,16 +8,56 @@
     android:background="@color/black"
     android:padding="8dp">
 
-    <!-- Header -->
-    <TextView
-        android:id="@+id/onlineTitle"
+    <!-- Header & Search Row -->
+    <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="🎧 Online Music"
-        android:textSize="20sp"
-        android:textStyle="bold"
-        android:textColor="@android:color/white"
-        android:padding="8dp"/>
+        android:padding="4dp"
+        xmlns:app="http://schemas.android.com/apk/res-auto">
+
+        <ImageButton
+            android:id="@+id/backBtnOnline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/back_icon"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:padding="8dp"
+            app:tint="@android:color/white"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:contentDescription="@string/back_btn" />
+
+        <TextView
+            android:id="@+id/onlineTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="🎧 Online Music"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:layout_marginStart="8dp"
+            app:layout_constraintStart_toEndOf="@+id/backBtnOnline"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/searchViewOnline"/>
+
+        <androidx.appcompat.widget.SearchView
+            android:id="@+id/searchViewOnline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/custom_search_view"
+            app:iconifiedByDefault="true"
+            app:queryHint="Search online songs..."
+            app:queryBackground="@android:color/transparent"
+            app:searchIcon="@drawable/search_icon"
+            app:closeIcon="@drawable/remove_icon"
+            app:theme="@style/OnlineSearchTheme"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
 
     <!-- Online Badge -->
     <TextView

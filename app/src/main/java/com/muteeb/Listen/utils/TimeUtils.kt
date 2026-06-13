@@ -1,4 +1,4 @@
-package com.harshRajpurohit.musicPlayer.utils
+package com.muteeb.Listen.utils
 
 fun formatDuration(ms: Long): String {
     val minutes = (ms / 1000) / 60

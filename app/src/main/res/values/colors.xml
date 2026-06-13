@@ -13,4 +13,5 @@
     <color name="cool_green">#64DD17</color>
     <color name="cool_pink">#F50057</color>
     <color name="yellow">#FFD600</color>
+    <color name="splash_background">#121212</color>
 </resources>

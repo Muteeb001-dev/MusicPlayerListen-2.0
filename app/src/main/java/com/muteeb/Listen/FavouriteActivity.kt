@@ -1,4 +1,4 @@
-package com.harshRajpurohit.musicPlayer
+package com.muteeb.Listen
 
 import android.annotation.SuppressLint
 import android.content.Intent
@@ -6,7 +6,7 @@ import android.os.Bundle
 import android.view.View
 import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.GridLayoutManager
-import com.harshRajpurohit.musicPlayer.databinding.ActivityFavouriteBinding
+import com.muteeb.Listen.databinding.ActivityFavouriteBinding
 
 class FavouriteActivity : AppCompatActivity() {
 

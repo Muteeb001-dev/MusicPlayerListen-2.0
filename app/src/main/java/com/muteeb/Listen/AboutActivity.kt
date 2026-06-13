@@ -1,8 +1,8 @@
-package com.harshRajpurohit.musicPlayer
+package com.muteeb.Listen
 
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
-import com.harshRajpurohit.musicPlayer.databinding.ActivityAboutBinding
+import com.muteeb.Listen.databinding.ActivityAboutBinding
 
 class AboutActivity : AppCompatActivity() {
 
@@ -17,7 +17,7 @@ class AboutActivity : AppCompatActivity() {
         binding.aboutText.text = aboutText()
     }
     private fun aboutText(): String{
-        return "Developed By: Harsh H. Rajpurohit" +
+        return "Developed By: Muteeb Tariq" +
                 "\n\nIf you want to provide feedback, I will love to hear that."
     }
 }

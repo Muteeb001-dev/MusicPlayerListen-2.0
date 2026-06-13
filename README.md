@@ -1,69 +1,41 @@
-# MusicPlayer
+# Listen 2.0 - Music Player
 
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen)  ![Kotlin](https://img.shields.io/badge/Kotlin-100%25-brightgreen)
 
-**A Simple Yet Feature-Rich Music Player Application based on Native MediaPlayer.**
+**Developed By: Muteeb Tariq**
 
----
-
-## 📦 APK Download
-
-Try it yourself and I’d love to hear your feedback 🙂:
-
-- [Download APK v2.0.0](https://drive.google.com/file/d/1HVmzkB4hSVR9_EcPAaj-VuQ4wbKfjsPj/view?usp=sharing)
-
----
-
-## 📸 Screenshots
-
-**Actual app looks even better! 😃**
-
-<kbd>
-  <img src="https://github.com/HarshAndroid/MusicPlayer/blob/master/music_player_screenshots/screen_2.png" width=30% height=30%/>
-  <img src="https://github.com/HarshAndroid/MusicPlayer/blob/master/music_player_screenshots/screen_7.png" width=30% height=30%/>
-  <img src="https://github.com/HarshAndroid/MusicPlayer/blob/master/music_player_screenshots/screen_5.png" width=30% height=30%/>
-  <img src="https://github.com/HarshAndroid/MusicPlayer/blob/master/music_player_screenshots/screen_1.png" width=30% height=30%/>
-  <img src="https://github.com/HarshAndroid/MusicPlayer/blob/master/music_player_screenshots/screen_8.png" width=30% height=30%/>
-  <img src="https://github.com/HarshAndroid/MusicPlayer/blob/master/music_player_screenshots/screen_6.png" width=30% height=30%/>
-  <img src="https://github.com/HarshAndroid/MusicPlayer/blob/master/music_player_screenshots/screen_3.png" width=30% height=30%/>
-  <img src="https://github.com/HarshAndroid/MusicPlayer/blob/master/music_player_screenshots/screen_4.png" width=30% height=30%/>
-</kbd>
+**A modern, feature-rich Music Player Application with both Offline and Online streaming capabilities.**
 
 ---
 
 ## ✨ Features
 
-- **Play/Pause Audio** using earphones.
-- **Play Next** feature—schedule upcoming songs.
-- **Dark Theme** with black theme option in settings.
-- **Custom Color Gradient** for each song based on album art.
-- **Favorite Songs** for easy access.
-- **Create & Manage Playlists**.
-- **Sleep Timer** for auto-shutdown.
-- **Audio Booster** and **Built-in Equalizer**.
-- **Custom Themes** for personalization.
-- **Swipe to Refresh** UI.
-- **Background Playback** with custom notifications.
-- Android 10 **notification with seek bar**.
-- Clean and modern UI with **Material Design Widgets**.
-- **And much more...**
+- **Online Music Streaming**: Search and stream millions of tracks online.
+- **Offline Playback**: Play all your local music files with high quality.
+- **Smart Search**: Real-time searching with expanded animation and debounce logic.
+- **Play Next**: Schedule upcoming songs on the fly.
+- **Theme Engine**: Dynamic themes that change button and icon colors automatically.
+- **Custom Color Gradient**: Dynamic gradients based on song album art.
+- **Material Design**: Clean and modern UI with fluid animations.
+- **Audio Booster**: Built-in equalizer and volume booster.
+- **Favorite Songs & Playlists**: Easily manage your favorite music.
+- **Background Playback**: Custom notifications with seek bar support.
+- **Sleep Timer**: Auto-shutdown for night listeners.
 
 ---
 
-## 🎥 YouTube Course
+## 📸 Screenshots
 
-Watch the full YouTube playlist:  
-[Watch on YouTube](https://youtube.com/playlist?list=PL8kbUJtS6hyaRM3LhIYOqIXK7LIoEJ4Qf)
+*Experience a clean, modern interface with dynamic themes.*
 
 ---
 
 ## 💡 Note
 
-This project is much more improved and optimized than the YouTube course project, with new features and better performance.
+This project is an advanced version of the original Music Player, optimized for performance and packed with new features like Online Mode and a unified design language.
 
 ---
 
 ## 💬 Feedback and Suggestions
 
-For any feedback or suggestions, feel free to contact me via email:  
-📧 [rajpurohitharsh2020@gmail.com](mailto:rajpurohitharsh2020@gmail.com)
+For any feedback or suggestions, feel free to reach out. I would love to hear from you!
